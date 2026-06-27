@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!-- Meta tag — informasi dasar halaman web -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLNDR — Fresh Smoothies</title>
+
+  <!-- Menghubungkan file CSS ke halaman ini -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav>
+    <!-- Logo -->
+    <a href="index.html" class="logo">BL<span>N</span>DR</a>
+
+    <!-- Menu navigasi -->
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="products.html">Produk</a></li>
+      <li><a href="about.html">Tentang Kami</a></li>
+    </ul>
+
+    <!-- Ikon keranjang -->
+    <a href="cart.html" class="cart-icon">
+      🛒
+      <span class="cart-count">0</span>
+    </a>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <!-- Bagian paling atas halaman utama -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Smoothies Segar, Setiap Harinya!</h1>
+      <p>Dibuat dari buah-buahan pilihan, tanpa pengawet, tanpa pemanis buatan. Pesan sekarang dan rasakan perbedaannya! 🌿</p>
+
+      <!-- Tombol aksi -->
+      <a href="products.html" class="btn btn-primary">Lihat Menu</a>
+    </div>
+
+    <!-- Emoji besar di hero -->
+    <div class="hero-emoji">🥤</div>
+  </section>
+
+  <!-- ===== FEATURED PRODUCTS ===== -->
+  <section class="section">
+    <h2 class="section-title">Menu Unggulan 🌟</h2>
+    <p class="section-subtitle">Pilihan favorit pelanggan kami minggu ini</p>
+
+    <!-- Container ini akan diisi oleh JavaScript -->
+    <div class="product-grid" id="featured-products">
+      <!-- Produk ditambahkan otomatis oleh script.js -->
+    </div>
+
+    <!-- Tombol ke halaman semua produk -->
+    <div style="text-align: center; margin-top: 35px;">
+      <a href="products.html" class="btn btn-secondary">Lihat Semua Menu →</a>
+    </div>
+  </section>
+
+  <!-- ===== KEUNGGULAN ===== -->
+  <section class="features">
+    <h2 class="section-title">Kenapa Pilih BLNDR? 💪</h2>
+    <p class="section-subtitle">Kami berkomitmen memberikan yang terbaik buat kamu</p>
+
+    <div class="features-grid">
+      <div class="feature-item">
+        <div class="icon">🍓</div>
+        <h3>100% Natural</h3>
+        <p>Semua bahan segar, tanpa pengawet dan pewarna buatan</p>
+      </div>
+      <div class="feature-item">
+        <div class="icon">⚡</div>
+        <h3>Proses Cepat</h3>
+        <p>Pesanan siap dalam 10 menit setelah order masuk</p>
+      </div>
+      <div class="feature-item">
+        <div class="icon">🚚</div>
+        <h3>Antar ke Rumah</h3>
+        <p>Layanan delivery tersedia setiap hari 08.00–20.00</p>
+      </div>
+      <div class="feature-item">
+        <div class="icon">💚</div>
+        <h3>Sehat & Bergizi</h3>
+        <p>Kaya vitamin dan antioksidan untuk tubuh lebih bugar</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-logo">BLNDR</div>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Produk</a></li>
+      <li><a href="about.html">Tentang Kami</a></li>
+      <li><a href="cart.html">Keranjang</a></li>
+    </ul>
+    <p>© 2025 BLNDR. Dibuat dengan ❤️ untuk gaya hidup sehat.</p>
+  </footer>
+
+  <!-- Notifikasi pop-up -->
+  <div class="alert" id="alert"></div>
+
+  <!-- Menghubungkan file JavaScript -->
+  <!-- Letakkan di BAWAH supaya HTML sudah dimuat duluan -->
+  <script src="script.js"></script>
+</body>
+</html>

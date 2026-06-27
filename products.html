@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — BLNDR</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Style tambahan khusus halaman Products -->
+  <style>
+    /* Header halaman produk */
+    .page-header {
+      background: linear-gradient(135deg, #FF6B35, #FFE66D);
+      padding: 50px 40px;
+      text-align: center;
+      color: white;
+    }
+
+    .page-header h1 {
+      font-size: 42px;
+      font-weight: 900;
+      margin-bottom: 10px;
+    }
+
+    .page-header p {
+      font-size: 16px;
+      opacity: 0.9;
+    }
+
+    /* Tombol filter */
+    .filter-bar {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      padding: 30px 20px 10px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      padding: 9px 22px;
+      border-radius: 50px;
+      border: 2px solid #ddd;
+      background: white;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      color: #777;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--orange);
+      color: var(--orange);
+    }
+
+    /* Tombol filter aktif */
+    .filter-btn.active {
+      background-color: var(--orange);
+      border-color: var(--orange);
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav>
+    <a href="index.html" class="logo">BL<span>N</span>DR</a>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html" class="active">Produk</a></li>
+      <li><a href="about.html">Tentang Kami</a></li>
+    </ul>
+
+    <a href="cart.html" class="cart-icon">
+      🛒
+      <span class="cart-count">0</span>
+    </a>
+  </nav>
+
+  <!-- ===== HEADER HALAMAN ===== -->
+  <div class="page-header">
+    <h1>Menu Smoothies 🧃</h1>
+    <p>Semua dibuat fresh setiap hari dari buah-buah pilihan terbaik</p>
+  </div>
+
+  <!-- ===== TOMBOL FILTER ===== -->
+  <!-- data-filter = nilai yang dibaca JavaScript untuk memfilter produk -->
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="all">🍹 Semua</button>
+    <button class="filter-btn" data-filter="hot">🔥 Terlaris</button>
+    <button class="filter-btn" data-filter="new">✨ Baru</button>
+    <button class="filter-btn" data-filter="promo">🏷️ Promo</button>
+  </div>
+
+  <!-- ===== DAFTAR SEMUA PRODUK ===== -->
+  <section class="section" style="padding-top: 20px;">
+    <div class="product-grid" id="all-products">
+      <!-- Diisi otomatis oleh script.js -->
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-logo">BLNDR</div>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Produk</a></li>
+      <li><a href="about.html">Tentang Kami</a></li>
+      <li><a href="cart.html">Keranjang</a></li>
+    </ul>
+    <p>© 2025 BLNDR. Dibuat dengan ❤️ untuk gaya hidup sehat.</p>
+  </footer>
+
+  <div class="alert" id="alert"></div>
+  <script src="script.js"></script>
+</body>
+</html>
